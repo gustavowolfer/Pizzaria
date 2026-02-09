@@ -1,6 +1,6 @@
 * body {
   background-color: #d03939;
-  min-width: 1101px;
+  min-width: 1151px;
   max-height: auto;
 }
 
@@ -20,11 +20,14 @@ div #menu {
 }
 
 #menu li {
+  padding-top: 8px;
+}
+
+#menu ul li a {
   border: 1px solid white;
   font-size: 20px;
-  width: 150px;
   text-align: center;
-  padding-top: 8px;
+  padding: 8px 20px;
 }
 
 #menu a {
@@ -32,10 +35,11 @@ div #menu {
   color: var(--text--color--menu);
 }
 
-#menu ul li:hover {
+#menu ul li a:hover {
   border: 2px solid white;
   background-color: black;
   transition: 0.1s;
+  padding: 8px 20px;
 }
 
 :root {
