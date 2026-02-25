@@ -6,7 +6,7 @@ Um projetinho ai<br/>
 </p>
 
 <p align="center">
-  <a href="#-tecnologias">Technology</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#-tecnologies">Technologies</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
   <a href="#-projeto">Projeto</a>
 </p>
 
@@ -16,7 +16,7 @@ Um projetinho ai<br/>
   <img alt="Em Breve" src="assets/preview.png" width="100%">
 </p>
 
-## Technology
+## Technologies
 
 Esse projeto, por enquanto, esta sendo desenvolvido com as seguintes tecnologias:
 
