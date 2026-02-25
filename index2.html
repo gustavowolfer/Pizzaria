@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Pedido</title>
+  </head>
+  <body>
+    <form method="get">
+      <fieldset>
+        <legend>Informações do pedido</legend>
+        <label for="pizza">Pizza:</label><br />
+        <select name="Pizza" id="pizza">
+          <option value="0">--Selecione a pizza--</option>
+          <option value="1">--Pizza de queijo--</option>
+          <option value="2">--Pizza de calabresa--</option>
+          <option value="3">--Pizza de coração de frango--</option>
+        </select>
+        <span></span>
+        <label for="quant">Quantidade:</label>
+        <input type="number" min="1" id="quant" />
+        <span></span>
+        <label for="ta">Tamanho</label>
+        <select id="tamanho">
+          <option value="pequeno">T. pequeno</option>
+          <option value="médio">T. médio</option>
+          <option value="grande">T. grande</option>
+          <option value="família">T. família</option>
+        </select>
+      </fieldset>
+    </form>
+  </body>
+</html>

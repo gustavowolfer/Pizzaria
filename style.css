@@ -97,3 +97,14 @@ p {
   margin-left: 0px;
   margin-right: 6px;
 }
+
+form {
+  background-color: #1c1c1c;
+  color: var(--text--color--menu);
+  font-size: 20px;
+  margin: auto 280px auto;
+}
+
+span {
+  padding-left: 100px;
+}
