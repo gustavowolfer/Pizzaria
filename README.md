@@ -27,8 +27,8 @@ Esse projeto, por enquanto, esta sendo desenvolvido com as seguintes tecnologias
 
 ## Projeto
 
-Pizzaria é um site feito para uma pizzaria <b>que não existe</b>, o mesmo irá possuir funçoês como fazer pedidos online e talvez outras funçoês.
+Pizzaria é um site feito para uma pizzaria <b>que não existe</b>, o mesmo irá possuir funções como fazer pedidos online e talvez outras funçoês.
 
-- <a href="https://gustavowolfer.github.io/Pizzaria/" target="_blank">Acesse o projeto, online</a>
+- <a href="https://gustavowolfer.github.io/Pizzaria/" target="_blank" >Acesse o projeto, online</a>
 
 ---
