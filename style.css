@@ -4,7 +4,7 @@
   max-height: auto;
 }
 
-div #menu {
+nav #menu {
   background-color: #1c1c1c;
   justify-content: center;
   margin: 5px 300px;
@@ -58,7 +58,7 @@ hr {
   font-size: 20px;
 }
 
-div #texto {
+main #texto {
   border: 1px solid whit;
   text-align: center;
   margin-top: -260px;
@@ -107,4 +107,8 @@ form {
 
 span {
   padding-left: 100px;
+}
+
+section {
+  padding: 20%;
 }
